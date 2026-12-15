@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration | Menuka Shrestha</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero compact">
+    <div class="hero-inner">
+      <p class="eyebrow">STUDENT HUB</p>
+      <h1>Student Registration</h1>
+      <p>Become part of our learning community</p>
+    </div>
+  </header>
+
+  <nav class="w3-bar navigation" aria-label="Main navigation">
+    <a href="index.html" class="w3-bar-item w3-button">Home</a>
+    <a href="registration.html" class="w3-bar-item w3-button">Join / Register</a>
+    <a href="students.html" class="w3-bar-item w3-button">Student Directory</a>
+  </nav>
+
+  <main class="w3-content page-content narrow">
+    <section class="form-panel w3-card">
+      <h2>Registration Details</h2>
+      <p class="intro">Please enter your information in the fields below.</p>
+      <form action="#" method="get">
+        <div class="w3-row-padding">
+          <div class="w3-half field">
+            <label for="full-name">Full name</label>
+            <input class="w3-input w3-border" id="full-name" name="full_name" type="text" placeholder="Your full name" required>
+          </div>
+          <div class="w3-half field">
+            <label for="student-id">Student ID</label>
+            <input class="w3-input w3-border" id="student-id" name="student_id" type="text" placeholder="Your student ID" required>
+          </div>
+        </div>
+        <div class="w3-row-padding">
+          <div class="w3-half field">
+            <label for="email">Email address</label>
+            <input class="w3-input w3-border" id="email" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+          <div class="w3-half field">
+            <label for="birthday">Date of birth</label>
+            <input class="w3-input w3-border" id="birthday" name="birthday" type="date" required>
+          </div>
+        </div>
+        <div class="w3-row-padding">
+          <div class="w3-half field">
+            <label for="department">Department</label>
+            <select class="w3-select w3-border" id="department" name="department" required>
+              <option value="" disabled selected>Choose department</option>
+              <option>Information Technology</option>
+              <option>Web Development</option>
+              <option>Business Information</option>
+            </select>
+          </div>
+          <div class="w3-half field">
+            <label for="year">Study year</label>
+            <select class="w3-select w3-border" id="year" name="study_year" required>
+              <option value="" disabled selected>Choose year</option>
+              <option>Year 1</option><option>Year 2</option><option>Year 3</option><option>Year 4</option>
+            </select>
+          </div>
+        </div>
+        <fieldset class="choice-box">
+          <legend>Preferred study style</legend>
+          <label><input class="w3-radio" type="radio" name="study_style" value="individual" required> Individual</label>
+          <label><input class="w3-radio" type="radio" name="study_style" value="group"> Group</label>
+          <label><input class="w3-radio" type="radio" name="study_style" value="both"> Both</label>
+        </fieldset>
+        <fieldset class="choice-box">
+          <legend>Topics you are interested in</legend>
+          <label><input class="w3-check" type="checkbox" name="interest" value="html"> HTML</label>
+          <label><input class="w3-check" type="checkbox" name="interest" value="css"> CSS</label>
+          <label><input class="w3-check" type="checkbox" name="interest" value="python"> Python</label>
+          <label><input class="w3-check" type="checkbox" name="interest" value="design"> Web design</label>
+        </fieldset>
+        <div class="buttons">
+          <button class="w3-button submit-btn" type="submit">Send Registration</button>
+          <button class="w3-button reset-btn" type="reset">Clear Form</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <footer>© 2026 Menuka Shrestha · Student Hub</footer>
+</body>
+</html>
